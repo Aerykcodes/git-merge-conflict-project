@@ -1,6 +1,6 @@
 # Simple Calculator
 
-A simple Python calculator project managed using Git and GitHub.
+A simple Python calculator supporting basic arithmetic operations.
 
 ## Features
 
