@@ -1,6 +1,5 @@
 # Simple Calculator
-
-A simple Python calculator supporting basic arithmetic operations.
+A simple Python calculator supporting basic arithmetic operations, division, and error handling.
 
 ## Features
 
